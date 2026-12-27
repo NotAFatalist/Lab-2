@@ -1,4 +1,19 @@
 # Lab-2
+Лабораторная работа №2 по Python: чтение CSV, поиск книг, генератор библиографических ссылок и разбор XML.
+
+![Python](https://img.shields.io/badge/python-3-blue)
+![Educational project](https://img.shields.io/badge/kind-educational%20project-blue)
+![License](https://img.shields.io/badge/license-not%20specified-lightgrey)
+
+![Social preview](assets/social-preview.png)
+
+## Содержание
+
+- [Лабораторная работа №2](#лабораторная-работа-2)
+- [Установка](#установка)
+- [Использование](#использование)
+- [Лицензия](#лицензия)
+
 ## Лабораторная работа №2
 
 **Задание**
@@ -32,3 +47,24 @@
 * О формате CSV: https://blog.skillfactory.ru/glossary/csv/  
 * О библиотеке xml.dom: https://docs.python.org/3/library/xml.dom.minidom.html  
 * О формате XML: https://help.reg.ru/support/hosting/razmeshcheniye-sayta-otobrazheniye-v-brauzere/chto-takoye-format-xml
+
+## Установка
+
+Проект использует только стандартную библиотеку Python.
+
+```bash
+git clone https://github.com/NotAFatalist/Lab-2.git
+cd Lab-2
+```
+
+## Использование
+
+```bash
+python main.py
+```
+
+Команда `python main.py` обрабатывает `books.csv`, `python main.py --en` — `books-en.csv`, `python main.py --xml` — только `currency.xml`.
+
+## Лицензия
+
+Учебная работа. Исходный репозиторий — [ITMOPython-2022/Lab-2](https://github.com/ITMOPython-2022/Lab-2); лицензия в нём не заявлена, поэтому этот форк не перелицензирует чужой код.

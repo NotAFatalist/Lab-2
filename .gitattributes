@@ -1,0 +1,16 @@
+# Normalise line endings: LF in the repository and in the working tree.
+* text=auto eol=lf
+
+# Binary artefacts must never be line-ending converted.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.ttf binary
+*.pdf binary
+*.zip binary
+*.mp4 binary
+*.exe binary
+*.csv binary
